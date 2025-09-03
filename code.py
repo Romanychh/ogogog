@@ -26,8 +26,26 @@ print(name+ "  " + perekonnanimi)
 lemmikloom = input("Sisesta oma lemmik loom: ")
 print("Minu lemmikloom on: " + lemmikloom)
        
-pikkus = input("sisesta pikkus: ")
-laius = input(siseta laius: ")
+pikkus = int(input("sisesta pikkus: "))
+laius = int(input(siseta laius: "))
  umbermot = 2 * (pikkus + laius)
  pindala = pikkus * lauis)
- pindala = 
+ pindala = pikkus * laius
+ print( ümbermööt: " umbermot)
+ print("laius: ", laius)
+ 
+ 
+ #1.salvesta iga sastus eraldi muutujasse
+#2.väljasta tervitusteks, kus kasutakse nimi ja vanus
+#3.väljasta lause elukoha kohta
+#4.vööljesta lause lemmikfilmi kohta ja muusika kohta
+#5.väljasta kõik toitud üles lauses. (Minu lemmiktoitud on ?, ? ja ?)
+
+nimi int(sisesta oma nimi"))
+vanus int (sisesta vanus "))
+elukoht(lim) int (imput"))
+lemmik(+film)(*sisesta lemmik(filmi)
+kola lemmik toitu input (sisesta oma lemmik toitu"))
+
+              
+
